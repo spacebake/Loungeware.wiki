@@ -1,5 +1,8 @@
+# Preface
+By default all games will run when you press play. If you'd like to run a specific game to test / develop it you must create a config file. This is not as scary as it sounds: 
+
 # Name/Location
-Navigate to `Loungeware/datafiles` and duplicate `config.example.json`. Rename it to `config.dev.json`
+Navigate to `Loungeware/datafiles` outside of GMS2 ( like in windows explorer ) and duplicate `config.example.json`. Rename it to `config.dev.json`
 
 This file contains information to use while testing your game, and is ignored by git.
 
