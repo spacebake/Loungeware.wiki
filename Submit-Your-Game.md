@@ -15,7 +15,7 @@ git push origin
 ### Github Desktop
 
 ![](https://i.imgur.com/aV7KmwS.png)
-![](https://cdn.discordapp.com/attachments/683800414637785149/863496115890028544/unknown.png)
+![](https://i.imgur.com/uGaLoee.png)
 
 ## 3) Create a pull request
 1. In **your fork**, click the pull requests tab at the top
