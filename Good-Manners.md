@@ -7,13 +7,10 @@ Prefix all global variables, script functions, macros, and assets with `yourname
 If you intend to use these over multiple of your own microgames, you can simply prefix with just `yourname_`
 
 # Memory
-ds_* structures are automatically added to a list and destroyed when your game ends.
-
-If you make any surfaces, make sure to manually free them when your game ends.
-
-Do not use static variables with data structures in them, since they will be marked to be collected.
-
-No persistent objects or global variables are allowed.
+- ds_* structures are automatically managed and cleaned up when your game ends.
+- Any other created resources, like surfaces, are not managed and you must clean them up yourself. This is very important.
+- Do not use static variables with data structures in them, since they will be marked to be collected.
+- No persistent objects or global variables are allowed.
 
 # Input
 You must use the macros provided in the `public_player_inputs` script in order to check for input.
