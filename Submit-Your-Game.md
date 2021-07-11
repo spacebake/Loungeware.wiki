@@ -17,7 +17,7 @@ git push origin
 ![](https://cdn.discordapp.com/attachments/683800414637785149/863495762071126036/unknown.png)
 ![](https://cdn.discordapp.com/attachments/683800414637785149/863496115890028544/unknown.png)
 
-### 1) Create a pull request
+### 3) Create a pull request
 1. In **your fork**, click the pull requests tab at the top
 2. Click new pull request
 3. Type a title and description for your pull request
