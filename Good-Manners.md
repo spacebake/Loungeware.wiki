@@ -1,6 +1,9 @@
 # Preface 
 Since multiple developers will be working on unrelated games it's a good idea to make sure no one is stepping on eachother's toes. There are some simple guidelines in place to help aid this. If you're not sure, it's always a good idea to look at what someone else did first.
 
+# Working Location
+You must create your own author/game folder under `Microgames` inside of GMS2. This is the only place you may add or change files. Any submissions that write to files outside of your unique author location will be rejected ( ignoring .yyp and other files that will obviously change without your consent ) 
+
 # Naming conventions
 Prefix all global variables, script functions, macros, and assets with `yourname_gamename_`. 
 
