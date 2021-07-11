@@ -1,3 +1,6 @@
+# Preface 
+Since multiple developers will be working on unrelated games it's a good idea to make sure no one is stepping on eachother's toes. There are some simple guidelines in place to help aid this. If you're not sure, it's always a good idea to look at what someone else did first.
+
 # Naming conventions
 Prefix all global variables, script functions, macros, and assets with `yourname_gamename_`. 
 
