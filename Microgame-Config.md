@@ -76,11 +76,17 @@ _If this is false, do not call `microgame_win()`_
 Whether your game supports different difficulty levels. DIFFICULTY is a global variable you can check to view the current Difficulty.
 Difficulty is an Int between 1 and 5 that increases as the player plays microgames without losing.
 
-_Supporting this is entirely optional._
+_Supporting this is optional._
 
 ### `credits` (Array<String>)
 This array should contain the names of people you want to credit. You may use this to credit royalty-free services too.
 These credits will be displayed on a separate credits screen (eventually).
 
 ### `date_added` (String)
-Date the game was added (YY/MM/DD). This might be used in the future in case games need to be sorted by date.
+Date the game was added (YY/MM/DD). This is used to sort games by date.
+
+### `is_enabled` (Bool)
+Whether your game will show up when playing Loungeware. This might be turned off if your game has a breaking bug.
+
+Test mode disregards this setting.
+
