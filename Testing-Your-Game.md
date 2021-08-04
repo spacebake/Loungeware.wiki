@@ -18,5 +18,5 @@ Your unique game key. This is the name of your microgame config file without the
 Defaults to "". This lets the game know which microgame to test when test mode is on.
 
 ### `config_example_version` (number)
-Leave this setting as it was when you duplicated this file from the example. You don't need to do anything with this.
+Used in case config format is changed. Leave as default
 
