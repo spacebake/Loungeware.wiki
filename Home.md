@@ -19,7 +19,7 @@ git clone https://github.com/your-name/Loungeware
 ### 2) Set up your microgame config
 See [[Microgame-Config|Microgame-Config]]
 
-### 3) Set up your test config (optional but recommended)
+### 3) Set up your test config
 See [[Testing-Your-Game|Testing-Your-Game]]
 
 # Submitting your game
