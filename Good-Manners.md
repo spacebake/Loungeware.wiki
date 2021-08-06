@@ -13,12 +13,12 @@ If you intend to use these over multiple of your own microgames, you can simply 
 - ds_* structures are automatically managed and cleaned up when your game ends.
 - Any other created resources, like surfaces, are not managed and you must clean them up yourself. This is very important.
 - Do not use static variables with data structures in them, since they will be marked to be collected.
-- No persistent objects or global variables are allowed.
+- No persistent objects (global variables are allowed though)
 
 # Input
 You must use the macros provided in the `public_player_inputs` script in order to check for input.
 
-You get 4 directional keys (arrows/WASD) and a and b buttons (X and Z/K and L).
+You get 4 directional keys (arrows/WASD) and A and B buttons (X and Z or K and L).
 This is to keep input uniform across all games.
 
 # Audio
