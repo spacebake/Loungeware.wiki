@@ -22,5 +22,8 @@ See [[Microgame-Config|Microgame-Config]]
 ### 3) Set up your test config
 See [[Testing-Your-Game|Testing-Your-Game]]
 
+### 4) Make your game
+Make your game like you would any other GameMaker project. Be sure to follow the guidelines in [[Good-Manners|Good-Manners]].
+
 # Submitting your game
 See [[Submit-Your-Game|Submit-Your-Game]]
