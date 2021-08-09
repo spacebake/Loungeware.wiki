@@ -6,7 +6,15 @@ This is so that you can access new Loungeware features, as well as resolve merge
 
 ### 2) Fetch and merge
 ### Command Line
-`git pull https://github.com/spacebake/loungeware`
+Correct way
+```
+git fetch upstream
+git merge upstream/main
+```
+Lazy way
+```
+git pull https://github.com/spacebake/loungeware
+```
 
 ### Github Desktop
 #### Fetch origin
