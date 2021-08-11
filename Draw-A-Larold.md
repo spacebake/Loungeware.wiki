@@ -7,6 +7,6 @@
 
 ## Use these two colours:
 
-🌕`#1a1721`
+🌕`#ffc89c`
 
-⚫`#ffc89c`
+⚫`#1a1721`
