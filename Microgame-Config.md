@@ -1,11 +1,14 @@
 # Name/Location
-Outside of GMS2, create a folder in `Loungeware/datafiles/games` and name it as your username. Your config file will go in here.
+Duplicate the `example_metadata` script inside the Microgames group, and rename it `yourname_gamename_metadata`. Create your own group named as your name, and place the metadata file in it. 
 
-Name your config file `username_gamename.json`. The filename (minus .json) will be the game key in `config.dev.json`.
-Make sure this is unique.
+You should have an individual metadata script per game
+
+Uncomment the function call (CTRL + SHIFT + K)
+
+Your file hierarchy should be `Microgames/yourname/yourname_gamename_metadata`.
 
 # Content
-Copy the contents of `example.json` (Loungeware/datafiles/games/example.json) into your config file. Modify fields according to the information below.
+Modify arguments passed to the `microgame_register` function according to the information below.
 See other people's files for examples.
 
 ### `config_version` (Int)
@@ -76,17 +79,26 @@ _If this is false, do not call `microgame_win()`_
 Whether your game supports different difficulty levels. DIFFICULTY is a global variable you can check to view the current Difficulty.
 Difficulty is an Int between 1 and 5 that increases as the player plays microgames without losing.
 
-_Supporting this is optional._
+_Supporting this is optional if it wouldn't make sense in your game_
 
 ### `credits` (Array<String>)
 This array should contain the names of people you want to credit. You may use this to credit royalty-free services too.
 These credits will be displayed on a separate credits screen (eventually).
 
-### `date_added` (String)
-Date the game was added (YY/MM/DD). This is used to sort games by date.
+### `date_added` (Struct)
+Date the game was added, in the following format:
+```js
+{
+  day : ... , // a number between 1 and 99
+  month : ... , // a number between 1 and 12 OR a graphical month name, such as "december" or "feb"
+  year : ... , // a number between 1 and 99 OR between 2000 and 2099
+}
+```
+
+You may also use `YY/MM/DD` format, however the struct method is preferred.
 
 ### `is_enabled` (Bool)
-Whether your game will show up when playing Loungeware. This might be turned off if your game has a breaking bug.
+Whether your game will show up when playing Loungeware in non-test mode. This might be turned off if your game has a breaking bug.
 
 Test mode disregards this setting.
 
