@@ -28,5 +28,7 @@ Make your game like you would any other GameMaker project. Be sure to follow the
 ### 5) Fetch and merge from upstream
 Follow the guidelines in [[Fetch-From-Upstream|Fetch-From-Upstream]] over when and how to sync your fork.
 
+*If you're not comfortable resolving merge conflicts yourself, skip this step.*
+
 # Submitting or updating your game
 See [[Submit-Your-Game|Submit-Your-Game]]
