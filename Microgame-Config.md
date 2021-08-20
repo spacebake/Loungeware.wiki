@@ -1,7 +1,9 @@
 # Name/Location
-Duplicate the `example_metadata` script inside the Microgames group, and rename it `yourname_gamename_metadata`. Create your own group named as your name, and place the metadata file in it. 
+Duplicate the `example_metadata` script inside the Microgames folder and rename it `yourname_gamename_metadata`. 
+Create a new folder using your name as the folder name and place the duplicated metadata file inside it.
+Create your own group named as your name, and place the metadata file in it. 
 
-You should have an individual metadata script per game
+You should have an individual metadata script per game.
 
 Uncomment the function call (CTRL + SHIFT + K)
 
@@ -24,10 +26,9 @@ Make sure it fits on the Gameboy screen.
 
 ### `prompt` (String)
 This prompt will be displayed when your game starts. An exclamation mark (!) will be appended automatically to the end of this string.
-
 Try to keep this as simple as possible. For example, a game about dunking a cookie would have a prompt of "DUNK".
 
-### `init_room` (String)
+### `init_room` (Room)
 Room to start your microgame in.
 
 ### `view_width`/`view_height` (Int)
@@ -44,12 +45,12 @@ _The time after winning is a good time to show some kind of animation to take up
 
 **Try to aim for 4-6 seconds. The absolute maximum is 12 seconds**
 
-### `music_track` (String?)
-Accepts an audio name or false. Defaults to noone.
-
+### `music_track` (Sound)
+An audio resource to use as the music for your microgame. 
 This track will be played when your game starts, and will automatically fade out when the game ends.
+Set this to noone or -1 if you would rather handle the playing of music yourself.
 
-### `music_loops` (Bool?)
+### `music_loops` (Bool)
 Whether to loop `music_track`. Defaults to true
 
 ### `interpolation_on` (Bool)
@@ -65,7 +66,7 @@ Secondary colour for your cartridge.
 If this is a string, it will try to be read as hex (BBGGRR). You may prefix your hex string with "$", "#", "0x", or no prefix.
 If this is an array, it will try to be read as [R, G, B] on a scale of 0-255.
 
-### `cartridge_label` (String)
+### `cartridge_label` (Sprite)
 Name of a sprite to be used as the cartridge label. The sprite should be 152x72.
 
 ### `default_is_fail` (Bool)
