@@ -1,11 +1,11 @@
 # Name/Location
-Duplicate the `example_metadata` script inside the Microgames folder and rename it `yourname_gamename_metadata`. 
-Create a new folder using your name as the folder name and place the duplicated metadata file inside it.
+Open the project in GMS2 and Duplicate the `example_metadata` script inside the "Microgames" folder. Rename it `yourname_gamename_metadata`. 
+Create a new folder using your name as the folder name and place the duplicated metadata file inside of it.
 Create your own group named as your name, and place the metadata file in it. 
 
-You should have an individual metadata script per game.
+You should have an individual metadata script for each microgame that you make.
 
-Uncomment the function call (CTRL + SHIFT + K)
+Uncomment the function call 
 
 Your file hierarchy should be `Microgames/yourname/yourname_gamename_metadata`.
 
