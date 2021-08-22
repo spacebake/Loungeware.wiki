@@ -36,7 +36,7 @@ The initial view width/height for the game, you can change this at any time by c
 -1 sets this to the room size.
 This will be stretched to fit the Gameboy screen (480x320, 3:2).
 
-If you are making a pixelart game then it is strongly advised to use one of these resolutions: **480x320, 240x160, 120x80, 96x64**.
+If you are making a pixelart game then it is strongly advised you use one of these resolutions: **480x320, 240x160, 120x80, 96x64**.
 
 **If you are not sure about this, set these values to 480x320**
 
