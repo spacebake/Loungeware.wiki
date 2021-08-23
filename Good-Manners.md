@@ -45,7 +45,7 @@ Aim for your game to be around 4-6 seconds.
 Only use assets that are either yours or you have permission to redistribute.
 Loungeware is open source which means we can't have assets in the project that are not allowed to be redistributed.
 You can use an asset that you didn't make in the following cases:
-* the asset is in the public domain or has a CC0 license
+* the asset is original (created by you), or has a CC0 license
 * you have explicit, written permission from the author
 
 If you need to give credit, you can do so in the credits field in the microgame config.
