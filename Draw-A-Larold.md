@@ -7,6 +7,6 @@
 
 ## Use these two colours:
 
-🌕`#ffc89c`
+![](https://media.discordapp.net/attachments/855207226569392181/879906602981945344/light.png) `#ffc89c`
 
-⚫`#1a1721`
+![](https://media.discordapp.net/attachments/855207226569392181/879906632006524959/dark.png) `#1a1721`
