@@ -1,6 +1,6 @@
 # Get Started
 ### 0) Fork this repository
-![fork button](https://media.discordapp.net/attachments/855207226569392181/879900453037568000/unknown.png)
+![fork button](https://cdn.discordapp.com/attachments/855207226569392181/879900724811690044/unknown.png)
 ### 1) Clone your fork locally
 In order to start developing, you need to clone your fork to your machine.
 
