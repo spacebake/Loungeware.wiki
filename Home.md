@@ -15,7 +15,7 @@ git clone https://github.com/your-name/Loungeware
 ![](https://cdn.discordapp.com/attachments/855207226569392181/879902342688931850/unknown.png)
 
 * Or clone your fork with Github Desktop
-![](https://cdn.discordapp.com/attachments/683800414637785149/863492544943095838/unknown.png)
+![](https://media.discordapp.net/attachments/855207226569392181/879903220351238144/unknown.png)
 
 ### 2) Set up your microgame config
 See [[Microgame-Config|Microgame-Config]]
