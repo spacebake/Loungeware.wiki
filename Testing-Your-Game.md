@@ -1,4 +1,3 @@
-# Testing Your Game
 To develop your game you will need to be able to test it quickly and often.
 This page will show you how to make the project boot straight into your microgame every time you hit run. We also provide some basic debugging tools.
 
