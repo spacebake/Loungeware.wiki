@@ -1,6 +1,6 @@
 # Get Started
 ### 0) Fork this repository
-![fork button](https://camo.githubusercontent.com/08860abab92afba72e0da9070f01a9ce53f8ba6ffb056a791cc01e3845ce599e/68747470733a2f2f692e696d6775722e636f6d2f35484d6d5755312e706e67)
+![fork button](https://media.discordapp.net/attachments/855207226569392181/879900453037568000/unknown.png)
 ### 1) Clone your fork locally
 In order to start developing, you need to clone your fork to your machine.
 
