@@ -11,7 +11,7 @@ git clone https://github.com/your-name/Loungeware
 ```
 
 * Select download zip from the green code dropdown in your fork 
-![](https://cdn.discordapp.com/attachments/683800414637785149/863492659120308264/unknown.png)
+![](https://cdn.discordapp.com/attachments/855207226569392181/879901582785921085/unknown.png)
 
 * Or clone your fork with Github Desktop
 ![](https://cdn.discordapp.com/attachments/683800414637785149/863492544943095838/unknown.png)
