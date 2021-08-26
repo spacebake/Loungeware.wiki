@@ -17,7 +17,7 @@ Your **author ID** will never be shown in-game.
 # 2) Create Your **Dev Folder**
 
 ### Make A Metadata Script
-Open the "Microgames" folder in the resource tree and find the script named `example metadata`.
+Open the "Microgames" folder in the resource tree and find the script named `example_metadata`.
 
 ![enter image description here](https://media.discordapp.net/attachments/855207226569392181/879917868546924574/unknown.png)
 
