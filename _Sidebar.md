@@ -1,1 +1,0 @@
-![](https://cdn.discordapp.com/emojis/876613361779998792.png)
