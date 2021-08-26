@@ -28,7 +28,7 @@ Create a new folder in the "Microgames" folder. Name it with your **author ID**.
 
 This is your **dev folder**.
 
-Move the metadata file you made in the previous step into your dev folder.
+Move the metadata file made in the previous step into your dev folder.
 
 You will be creating folders for your microgame(s) and storing all your assets inside this folder.
 
@@ -54,7 +54,10 @@ Your microgame key must be **unique** and it must be **prefixed with your author
 
 
 ## Property Values
-You may not know what your microgame is going to be yet, so feel free to use placeholder values and edit the metadata script as you go.
+
+The next argument is a **struct** containing **property values**.
+
+*You may not know what game you're going to make yet, so feel free to use placeholder values and edit the metadata script as you go.*
 
 
 
@@ -91,7 +94,7 @@ creator_name:{
 ```
 
  - If you add multiple authors, they will be displayed in-game with an ampersand linking them: `John Doe & Jane Doe`.
- - If one of your authors does not already have an **author id**, you can make one up for them.
+ - If one of your authors does not already have an **author ID**, you can make one up for them.
  - You should not include minor credits in here -- for that, use the "credits" property.
  - If you think having this property as a struct is kinda weird, you're right, but it's a long story[.](https://media.discordapp.net/attachments/862782323728318529/874479470881439754/spacenetfusion.png?width=440&height=619)
 
@@ -136,9 +139,7 @@ When the timer expires, the microgame is over and the current win/lose state is 
  - You cannot use floating point numbers for this property -- it **must be an integer**. 
  - A function exists in the `public_functions` script for ending the timer early, but most games should not use this.
  - Try to aim for a `4-6` timer. The **absolute maximum** is `12` seconds.
- - The remaining time after you confirm your win/lose state is a good
-   time to show some kind of victory/loss animation to take up the rest
-   of the remaining time. [See Warioware for
+ - After you confirm your win/lose state, use the remaining time to show some kind of victory/loss animation. [See Warioware for
    examples](https://www.youtube.com/watch?v=YSh1BXg20TA&t=607s).
 
 ![enter image description here](https://cdn.discordapp.com/attachments/855207226569392181/879950290781077524/unknown.png)
@@ -255,7 +256,7 @@ HTML5 can be a little weird. Just because your game works on Windows doesn't mea
 ## `show_on_website` (Bool)
 **Whether or not to show your game on the Loungeware webite.**
 
-You should generally set this to `true`
+You should set this to `true`!
 
 ## `description` (Array)
 **An array of strings which briefly describes your microgame.**
