@@ -108,7 +108,7 @@ The prompt explains the game's objective to the player in one or two words.
 ![enter image description here](https://media.discordapp.net/attachments/855207226569392181/880088372201259079/unknown.png)
 
 ## `init_room` (Room)
-**The room that should load for your microgame.** 
+**The initial room that loads for your microgame.** 
 
  - If you want to use multiple rooms for your microgame, ask in the discord.
 
@@ -135,7 +135,7 @@ When the timer expires, the microgame is over and the current win/lose state is 
 
  - You cannot use floating point numbers for this property -- it **must be an integer**. 
  - A function exists in the `public_functions` script for ending the timer early, but most games should not use this.
- - *Try to aim for a `4-6` timer. The **absolute maximum** is `12` seconds.*
+ - Try to aim for a `4-6` timer. The **absolute maximum** is `12` seconds.
  - The remaining time after you confirm your win/lose state is a good
    time to show some kind of victory/loss animation to take up the rest
    of the remaining time. [See Warioware for
@@ -205,8 +205,8 @@ If this is false, your game will be counted as a **win** unless you call `microg
 **Whether your game supports difficulty levels.** 
 
  - `DIFFICULTY` is a global variable from `1-5`(int) that increases as the player continues to play in Arcade Mode.
- - You can check what the current difficulty level is and **tune your game** accordingly
- - Difficulty scaling is optional, but we **highly encourage you** to include it!
+ - You can check what the current difficulty level is and tune your game accordingly
+ - Difficulty scaling is optional, but we highly encourage you to include it!
 
 ## `credits` (Array)
 This array should contain the names of people you want to credit, as `strings`.
@@ -214,9 +214,9 @@ This array should contain the names of people you want to credit, as `strings`.
  - These credits will be displayed in the **gallery screen** for your
    microgame and on the **website**.
  - This is a good place to credit the people who contributed to
-   your microgame, such as **music makers**. You may also use it to credit websites and archives,
+   your microgame, such as music makers. You may also use it to credit websites and archives,
    like `freesound.org` for example.
-- You can use a **hyphen** to show what you are crediting each person for if you want to. Example: `["John Doe - art", "Jane Doe - Music"]`
+- You can use a hyphen to show what you are crediting each person for if you want to. Example: `["John Doe - art", "Jane Doe - Music"]`
  
 
 ![enter image description here](https://media.discordapp.net/attachments/855207226569392181/880099668044963870/unknown.png)
@@ -232,7 +232,7 @@ Format the date like this:
   year : ... , // a number between 2000 and 2099
 }
 ```
-- New games **show up first in the dev menu**, so you should fill this out now to **easily access your microgame** for testing.
+- **New games show up first in the dev menu**, so you should fill this out now to easily access your microgame for testing.
  - You may be wondering: "is this the date I *started working* on
    the game or the date I *submitted it*"? It doesn't really matter! The date is used to loosely sort microgames by the
    order they were made.
