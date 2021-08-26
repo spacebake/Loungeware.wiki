@@ -28,9 +28,9 @@ Create a new folder in the "Microgames" folder. Name it with your **author ID**.
 
 This is your **dev folder**.
 
-Move the metadata file you made in the previous step into your **dev folder**.
+Move the metadata file you made in the previous step into your dev folder.
 
-You will be creating folders for your microgame(s) and storing all your assets inside this **dev folder**.
+You will be creating folders for your microgame(s) and storing all your assets inside this folder.
 
 ![enter image description here](https://cdn.discordapp.com/attachments/855207226569392181/879928694905397278/unknown.png)
 
@@ -42,7 +42,7 @@ Open your metadata script and **uncomment the function call.**
 
 The data in this function tells Loungeware how to run your microgame.
 
-You can register **multiple microgames** in your metadata script with **multiple function calls**.
+You can register multiple microgames in your metadata script with multiple function calls.
 
 ## Microgame Key (String)
 Give your microgame a **unique key.** This is the first argument of the function.
@@ -54,7 +54,7 @@ Your microgame key must be **unique** and it must be **prefixed with your author
 
 
 ## Property Values
-You may not know what your microgame is going to be yet, so feel free to use placeholder values and **edit the metadata script** as you go.
+You may not know what your microgame is going to be yet, so feel free to use placeholder values and edit the metadata script as you go.
 
 
 
@@ -118,7 +118,7 @@ The prompt explains the game's objective to the player in one or two words.
 
 You can use any view size as long as it has an aspect ratio of `3:2`
 
- - `-1` in these fields defaults them to room width/height.
+ - `-1` defaults to room width and height.
  - If you are not sure, set these values to `480x320`.
  - You can change this at any time in-game by calling `camera_set_view_size()`
    on `CAMERA`.
@@ -130,7 +130,7 @@ You can use any view size as long as it has an aspect ratio of `3:2`
 ## `time_seconds` (Int)
 **Length of the microgame timer in seconds.** 
 
-Every game has a timer that is displayed at the bottom of the screen.
+Every game has a timer displayed at the bottom of the screen.
 When the timer expires, the microgame is over and the current win/lose state is confirmed.
 
  - You cannot use floating point numbers for this property -- it **must be an integer**. 
@@ -194,6 +194,7 @@ Every microgame in Loungeware has a cartridge associated with it. The cartridge 
 **Whether or not your microgame defaults to a lose state**
 
 If this is true, your game will be counted as a **fail** if the timer runs out before `microgame_win()` is called.
+
 If this is false, your game will be counted as a **win** unless you call `microgame_fail()`.
 
  - Most games will have this set to `true`, but there are types of
@@ -205,7 +206,7 @@ If this is false, your game will be counted as a **win** unless you call `microg
 **Whether your game supports difficulty levels.** 
 
  - `DIFFICULTY` is a global variable from `1-5`(int) that increases as the player continues to play in Arcade Mode.
- - You can check what the current difficulty level is and tune your game accordingly
+ - You can check what the current difficulty level is and tune your game accordingly.
  - Difficulty scaling is optional, but we highly encourage you to include it!
 
 ## `credits` (Array)
