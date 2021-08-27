@@ -1,6 +1,6 @@
 This page will show you how to set up **developer mode** to quickly test your microgame(s).
 
-## 1) Turn on developer mode 
+## 0) Turn on developer mode 
 The first time you run the project, you will be greeted with the **developer menu:**
 
 ![enter image description here](https://media.discordapp.net/attachments/855207226569392181/879864279333994497/unknown.png)
@@ -12,7 +12,7 @@ Select ***"I wanna test my microgame!"***
 **Arrow-keys** or **WASD** to navigate menu.
 **X** or **L** to confirm selection.
 
-## 2) Select Your Game
+## 1) Select Your Game
 You will now see a list of every game in the project:
 
 ![enter image description here](https://cdn.discordapp.com/attachments/855207226569392181/879871806595559484/unknown.png)
