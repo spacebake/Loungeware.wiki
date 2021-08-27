@@ -1,4 +1,4 @@
-# 1) Choose Your Author ID
+# 0) Choose Your Author ID
 You must prefix all of your assets with a unique **author ID**.
 
  - Your **author ID** should be some variation of your name or username.
@@ -14,7 +14,7 @@ Your **author ID** will never be shown in-game.
 
 
 
-# 2) Create Your **Dev Folder**
+# 1) Create Your **Dev Folder**
 
 ### Make A Metadata Script
 Open the "Microgames" folder in the resource tree and find the script named `example_metadata`.
@@ -36,7 +36,7 @@ You will be creating folders for your microgame(s) and storing all your assets i
 
 
 
-# 3) Fill In Your Metadata
+# 2) Fill In Your Metadata
 
 Open your metadata script and **uncomment the function call.**
 
@@ -284,6 +284,6 @@ how_to_play: [
 ]
 ```
 
-# 4) Party Time!
+# 3) Party Time!
 Now that your metadata is all filled out, you can start developing your microgame.
 See [this page](https://github.com/spacebake/Loungeware/wiki/Testing-Your-Game) to learn how to test your game!
