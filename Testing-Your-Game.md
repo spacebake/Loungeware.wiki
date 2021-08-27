@@ -23,9 +23,10 @@ Select your game from the list.
 
 You will now see a screen asking you to confirm your selection.
 Hit **"Confirm"** and Loungeware will begin running your microgame inside the gameboy overlay.
+
 From now on, whenever you run the project it will automatically boot into your chosen microgame and play it repeatedly on a loop!
 
-*You can press **"P"** on your keyboard at any point if you need to return to the developer menu.*
+*You can press **P** on your keyboard at any point if you need to return to the developer menu.*
 
 ## Additional Info
 We have provided some basic debug tools to help you develop your microgame:
@@ -66,15 +67,15 @@ The current win state of the microgame. You can check this to see if a win or fa
 
 ## `AUDIO`
 
-While testing you can press **M** to toggle muting all audio. 
+While testing you can press **M** to mute/unmute all audio. 
 
 ## `TIMER MODE`
 
-There are two timer modes: "normal" and "infinite".
+There are two timer modes: **normal** and **infinite**.
 
-In "normal" mode the timer functions as it would in the base game.
+In **normal** mode the timer functions as it would in the base game.
 
-In "infinite" mode the timer is disabled.
+In **infinite** mode the timer is disabled.
 
 Press **i** to toggle between these modes.
 
