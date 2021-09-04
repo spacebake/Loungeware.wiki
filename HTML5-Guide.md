@@ -1,25 +1,25 @@
-HTML5 in GM is a troublesome thing. Your game does not have to run in html5, but it shouldn't make html5 compiles fail entirely. 
+The HTML export for GMS 2 sometimes behaves differently than Desktop exports. Your game does not need to run on the HTML export, but we encourage you to support it!
 
 ## Shaders
 ### Do declare vars in for init
-Do not:
+Bad:
 ```
 float i;
 for(i = 0.0
 ```
 
-Do:
+Good:
 ```
 for(float i = 0.0
 ```
 
 ### Do not use non-constant expressions in loops 
-Do not: 
+Bad: 
 ```
 for(float i = uniform_dynamic_var; i < uniform_dynamic_var2; i++)
 ```
 
-Do:
+Good:
 ```
 for(float i = 0.0f; i < 100; i++){
     if(i >= uinform_dynamic_var_2){
