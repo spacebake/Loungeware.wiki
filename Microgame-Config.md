@@ -150,7 +150,7 @@ When the timer expires, the microgame is over and the current win/lose state is 
 
 This track will be played when your game starts, and will **automatically fade out** when the game ends.
 
- - Set this to `-1` for no music.
+ - Set this to `noone` for no music.
  - If you want to handle playing music yourself then you must use the
    `microgame_music_start(...)` function. Details can be found in the
    `public_audio_functions` script.
