@@ -210,6 +210,12 @@ If this is false, your game will be counted as a **win** unless you call `microg
  - You can check what the current difficulty level is and tune your game accordingly.
  - Difficulty scaling is optional, but we highly encourage you to include it!
 
+## `allow_subpixels` (Bool) 
+**Whether your game should allow sub-pixels.** 
+
+ - If set to `true`, the application surface will be automatically resized to your window size. This means that low-resolution games can have rotated sprites, or sprites drawn at subpixels.
+ - If set to `false`, the application surface will be automatically resized to your view size. 
+
 ## `credits` (Array)
 This array should contain the names of people you want to credit, as `strings`.
 
