@@ -259,6 +259,13 @@ HTML5 can be a little weird. Just because your game works on Windows doesn't mea
 - Reminder that the HTML5 export is now included in the [Indie Tier](https://www.yoyogames.com/en/get) of GameMaker, which you can get for free if you already had a license before the change to subscriptions.
 - If you can't test this for some reason then you could ask someone on the discord to check it works for you.
 - YoYo have some good info about debugging in HTML [here](https://help.yoyogames.com/hc/en-us/articles/360011541452-HTML5-Debugging-Your-Game-In-The-Browser).
+## `supports_pi`
+**Whether your will run on a Raspberry Pi 4**
+
+Generally, games that work on Windows work on Raspberry Pi. The major limiting factor for the Pi is mainly graphics performance.
+
+If your game's texture swaps and vertex batches are both lower than about 60 (including base game) it's fine to turn this on even if you don't have a Pi to test on.
+
 ## `show_on_website` (Bool)
 **Whether or not to show your game on the Loungeware webite.**
 
