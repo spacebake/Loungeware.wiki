@@ -18,16 +18,18 @@ git pull https://github.com/spacebake/loungeware
 
 ### Github Desktop
 #### Fetch origin
-![fetch origin img](https://cdn.discordapp.com/attachments/683800414637785149/874406548905009192/unknown.png)
+![fetch origin img](https://github.com/spacebake/Loungeware/assets/17294327/8
+3e16a7f-5e7f-4f3d-af7b-25ccf05a924b)
 
 #### Expand branch selector
-![branch selector img](https://cdn.discordapp.com/attachments/683800414637785149/874406609311379476/unknown.png)
+![branch selector img](https://github.com/spacebake/Loungeware/assets/17294327/e6fac4cf-1f14-4600-810c-3db72ed27ae8)
 
 #### Choose a branch to merge into main
-![choose branch button img](https://cdn.discordapp.com/attachments/683800414637785149/874406686255878174/unknown.png)
+![choose branch button img](https://github.com/spacebake/Loungeware/assets/17294327/14a620e2-0c18-4d00-bee2-7f60b7ca902b)
 
 #### Selecct upstream/main
-![select branch img](https://cdn.discordapp.com/attachments/683800414637785149/874406924588826624/unknown.png)
+
+![select branch img](https://github.com/spacebake/Loungeware/assets/17294327/85222df7-fad0-41c7-aa55-8eb95862f445)
 
 #### Create a merge commit
-![merge commit img](https://cdn.discordapp.com/attachments/683800414637785149/874407009175355442/unknown.png)
+![merge commit img](https://github.com/spacebake/Loungeware/assets/17294327/2dca6718-e28c-4c86-ad13-356cabd171c2)
