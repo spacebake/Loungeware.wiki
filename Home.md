@@ -1,8 +1,10 @@
 # Get Started
 ### 0) Fork this repository
-![fork button](https://cdn.discordapp.com/attachments/855207226569392181/879900724811690044/unknown.png)
+![fork button](https://github.com/spacebake/Loungeware/assets/17294327/668107db-5713-45f1-8c70-246539709c2d)
 ### 1) Clone your fork locally
 In order to start developing, you need to clone your fork to your machine.
+
+
 
 You can either:
 * Clone your fork from the command line
@@ -11,12 +13,11 @@ git clone https://github.com/your-name/Loungeware
 ```
 
 * Select download zip from the green code dropdown in your fork
-
-![](https://cdn.discordapp.com/attachments/855207226569392181/879902342688931850/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/f3ab8360-28bc-4c60-9bef-36383e22c7a6)
 
 * Or clone your fork with Github Desktop
 
-![](https://media.discordapp.net/attachments/855207226569392181/879903220351238144/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/90a36411-7daa-4994-84d3-024bf079307e)
 
 ### 2) Set up your microgame config
 See [[Microgame-Config|Microgame-Config]]
