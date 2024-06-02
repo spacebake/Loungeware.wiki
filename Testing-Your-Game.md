@@ -3,7 +3,7 @@ This page will show you how to set up **developer mode** to quickly test your mi
 ## 0) Turn on developer mode 
 The first time you run the project, you will be greeted with the **developer menu:**
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/879864279333994497/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/8025478c-77f9-442e-bdf0-f4c5e5aced83)
 
 From here you can choose to play the game normally or in developer mode.
 
@@ -15,7 +15,7 @@ Use **Arrow-keys** or **WASD** to navigate menu.
 ## 1) Select Your Game
 You will now see a list of every game in the project:
 
-![enter image description here](https://cdn.discordapp.com/attachments/855207226569392181/879871806595559484/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/2a8bfb95-7994-4840-8d4b-9cb317dcfe56)
 
 Select your game from the list.
 
@@ -31,7 +31,7 @@ From now on, whenever you run the project it will automatically boot into your c
 ## Additional Info
 We have provided some basic debug tools to help you develop your microgame:
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/879881829962887238/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/127fdddf-9ea6-4cc6-a1f3-3c2536e94d42)
 
 This panel will be displayed while your game is running in developer mode. It shows some information about your current test environment.
 
