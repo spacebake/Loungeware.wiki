@@ -1,12 +1,12 @@
 # Draw a shitty larold for Loungeware!
 ## Rules
-![rules img](https://cdn.discordapp.com/attachments/875110847914070087/878418950755598356/unknown.png) 
+![rules img](https://github.com/spacebake/Loungeware/assets/17294327/88e4aec9-7cad-4be1-b354-63cf43e3ce08) 
+
 
 ## Guide
-![](https://cdn.discordapp.com/attachments/862782323728318529/869768328003076136/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/df005e67-fe9e-492f-a8a5-f13a25cd5384)
 
 ## Use these two colours:
+![](https://github.com/spacebake/Loungeware/assets/17294327/b4d6e4fa-6a8d-420d-a22a-aa50c84abc13) `#ffc89c`
 
-![](https://media.discordapp.net/attachments/855207226569392181/879906602981945344/light.png) `#ffc89c`
-
-![](https://media.discordapp.net/attachments/855207226569392181/879906632006524959/dark.png) `#1a1721`
+![](https://github.com/spacebake/Loungeware/assets/17294327/f42ca5af-9171-47dd-9920-a5cbac44b0af) `#1a1721`
