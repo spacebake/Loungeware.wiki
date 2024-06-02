@@ -18,8 +18,7 @@ git pull https://github.com/spacebake/loungeware
 
 ### Github Desktop
 #### Fetch origin
-![fetch origin img](https://github.com/spacebake/Loungeware/assets/17294327/8
-3e16a7f-5e7f-4f3d-af7b-25ccf05a924b)
+![fetch origin img](https://github.com/spacebake/Loungeware/assets/17294327/83e16a7f-5e7f-4f3d-af7b-25ccf05a924b)
 
 #### Expand branch selector
 ![branch selector img](https://github.com/spacebake/Loungeware/assets/17294327/e6fac4cf-1f14-4600-810c-3db72ed27ae8)
