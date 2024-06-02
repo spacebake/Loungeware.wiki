@@ -19,7 +19,8 @@ Your **author ID** will never be shown in-game.
 ### Make A Metadata Script
 Open the "Microgames" folder in the resource tree and find the script named `example_metadata`.
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/879917868546924574/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/66f9d15a-ee0f-4c7b-9602-228b5ddc46a8)
+
 
 **Make a copy** of this script and rename it to `{YOUR AUTHOR ID HERE}_metadata`.
 
@@ -32,8 +33,7 @@ Move the metadata file made in the previous step into your dev folder.
 
 You will be creating folders for your microgame(s) and storing all your assets inside this folder.
 
-![enter image description here](https://cdn.discordapp.com/attachments/855207226569392181/879928694905397278/unknown.png)
-
+![](https://github.com/spacebake/Loungeware/assets/17294327/87a1a621-0235-4cd5-bfbd-2d85a09699b1)
 
 
 # 2) Fill In Your Metadata
@@ -49,9 +49,7 @@ Give your microgame a **unique key.** This is the first argument of the function
 
 Your microgame key must be **unique** and it must be **prefixed with your author ID**.
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/879939155298246716/unknown.png)
-
-
+![](https://github.com/spacebake/Loungeware/assets/17294327/a3176803-c4c3-4078-842c-46c7688e6480)
 
 ## Property Values
 
@@ -75,7 +73,7 @@ This name will be shown **in-game** as well as on the **website**.
    example). 
  - Use whatever name you want!
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/879947679591972874/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/dea7099c-d939-4e8e-a941-ff7e2f9040eb)
 
 ## `authors` (Struct)
 **Your **author ID** and a display name as a key/value pair in a struct.**
@@ -96,7 +94,7 @@ creator_name:{
  - If you add multiple authors, they will be displayed in-game with an ampersand linking them: `John Doe & Jane Doe`.
  - If one of your authors does not already have an **author ID**, you can make one up for them.
  - You should not include minor credits in here -- for that, use the "credits" property.
- - If you think having this property as a struct is kinda weird, you're right, but it's a long story[.](https://media.discordapp.net/attachments/862782323728318529/874479470881439754/spacenetfusion.png?width=440&height=619)
+ - If you think having this property as a struct is kinda weird, you're right, but it's a long story.
 
 ## `prompt` (String)
 **Prompt to be displayed when your microgame begins.**
@@ -106,9 +104,10 @@ The prompt explains the game's objective to the player in one or two words.
  - Try to keep this as **simple as possible**. For example, a game about
    putting out a fire would have a prompt like `"DOUSE"`.
  - An exclamation mark (!) will be automatically added to the end of
+
    the prompt.
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/880088372201259079/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/f194dafd-745f-40d9-b719-fc785ef29651)
 
 ## `init_room` (Room)
 **The initial room that loads for your microgame.** 
@@ -142,8 +141,7 @@ When the timer expires, the microgame is over and the current win/lose state is 
  - After you confirm your win/lose state, use the remaining time to show some kind of victory/loss animation. [See Warioware for
    examples](https://www.youtube.com/watch?v=YSh1BXg20TA&t=607s).
 
-![enter image description here](https://cdn.discordapp.com/attachments/855207226569392181/879950290781077524/unknown.png)
-
+![](https://github.com/spacebake/Loungeware/assets/17294327/8a954d46-2e9c-47ca-b7b4-02b0320fac78)
 
 ## `music_track` (Sound)
 **Audio resource to be used as the music for your microgame.** 
@@ -179,7 +177,8 @@ Every microgame in Loungeware has a cartridge associated with it. The cartridge 
  - If this property is an **array**, it will try to be read as `[R, G, B]` on a scale
    of `0-255`.
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/880094905609908244/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/5ec0d491-db14-4505-9a49-950948dab907)
+
 
 ## `cartridge_label` (Sprite)
 
@@ -189,7 +188,7 @@ Every microgame in Loungeware has a cartridge associated with it. The cartridge 
 - Sprites that are not sized correctly will be **rejected by the game**.
 - The first frame of the sprite will be used.
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/880095537020416100/unknown.png)
+![](https://github.com/spacebake/Loungeware/assets/17294327/b3baa771-fce4-4c1e-84f4-843b4b6a0e1d)
 
 ## `default_is_fail` (Bool)
 **Whether or not your microgame defaults to a lose state**
@@ -227,7 +226,7 @@ This array should contain the names of people you want to credit, as `strings`.
 - You can use a hyphen to show what you are crediting each person for if you want to. Example: `["John Doe - art", "Jane Doe - Music"]`
  
 
-![enter image description here](https://media.discordapp.net/attachments/855207226569392181/880099668044963870/unknown.png)
+![enter image description here](https://github.com/spacebake/Loungeware/assets/17294327/c8ce15c7-cc41-494f-af46-2c108fac56ef)
 
 
 ## `date_added` (Struct)
