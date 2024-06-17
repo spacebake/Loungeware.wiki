@@ -13,7 +13,8 @@ git clone https://github.com/your-name/Loungeware
 ```
 
 * Select download zip from the green code dropdown in your fork
-![](https://github.com/spacebake/Loungeware/assets/17294327/f3ab8360-28bc-4c60-9bef-36383e22c7a6)
+![](https://github.com/spacebake/Loungeware/assets/17294327/d6c82be6-953e-4754-9967-edafb3c09a69)
+
 
 * Or clone your fork with Github Desktop
 
