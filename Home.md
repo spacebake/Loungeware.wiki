@@ -18,7 +18,7 @@ git clone https://github.com/your-name/Loungeware
 
 * Or clone your fork with Github Desktop
 
-![](https://github.com/spacebake/Loungeware/assets/17294327/90a36411-7daa-4994-84d3-024bf079307e)
+![](https://github.com/spacebake/Loungeware/assets/17294327/8f132bcc-76d7-4c68-ac22-1e2a78cf6fad)
 
 ### 2) Set up your microgame config
 See [[Microgame-Config|Microgame-Config]]
