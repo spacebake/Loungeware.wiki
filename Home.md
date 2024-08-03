@@ -26,6 +26,7 @@ Loungeware has been around longer than you may realize! We want to make sure the
 
 The LTS version of GameMaker is a completely separate install on your PC so you can have your current version of GameMaker installed alongside at the same time. 
 
+### Suggested:
 Download it directly from Gamemaker here: [https://gamemaker.io/en/download/windows/lts/GameMaker.exe](https://gamemaker.io/en/download/windows/lts/GameMaker.exe)
 
 ### Advanced Use Only: 
