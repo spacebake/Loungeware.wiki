@@ -1,38 +1,38 @@
 # Get Started
-### 0) Fork this repository
+
+If you've worked with GameMaker and used Github before then this is going to be familiar for you. If this is your first time do not worry! This guide is all that you need to get ready. If you get stuck at any point come see us on Discord! 
+
+## 0) Fork this repository
+Forking the project allows you to make changes to the project without advanced permissions on the official repository, just click FORK on the github website. 
+
 ![fork button](https://github.com/spacebake/Loungeware/assets/17294327/668107db-5713-45f1-8c70-246539709c2d)
-### 1) Clone your fork locally
-In order to start developing, you need to clone your fork to your machine.
 
+## 1) Clone your fork locally
+Once it's forked on github you can get the files onto your machine, and start working.
 
-
-You can either:
-* Clone your fork from the command line
+* You can clone your fork from the command line
 ```
 git clone https://github.com/your-name/Loungeware
 ```
 
-* Select download zip from the green code dropdown in your fork
-![](https://github.com/spacebake/Loungeware/assets/17294327/d6c82be6-953e-4754-9967-edafb3c09a69)
-
-
-* Or clone your fork with Github Desktop
+* Or clone your fork with Github Desktop ( or any GUI of your choice ) 
 
 ![](https://github.com/spacebake/Loungeware/assets/17294327/8f132bcc-76d7-4c68-ac22-1e2a78cf6fad)
 
-### 2) Set up your microgame config
-See [[Microgame-Config|Microgame-Config]]
+Remember if you need help with Git come ask us on Discord!
 
-### 3) Set up your test config
-See [[Testing-Your-Game|Testing-Your-Game]]
+### 2) Running the project  
+Loungeware has been around longer than you may realize! We want to make sure the game you write is around for years to come, in this effort we use the LTS ( Long Term Support ) version of GameMaker and you will too! The LTS version of GameMaker is a completely separate install on your PC so you can have your current version of GameMaker installed alongside at the same time. 
 
-### 4) Make your game
-Make your game like you would any other GameMaker project. Be sure to follow the guidelines in [[Good-Manners|Good-Manners]].
+Download it directly from Gamemaker here: [https://gamemaker.io/en/download/windows/lts/GameMaker.exe](https://gamemaker.io/en/download/windows/lts/GameMaker.exe)
 
-### 5) Fetch and merge from upstream
-Follow the guidelines in [[Fetch-From-Upstream|Fetch-From-Upstream]] over when and how to sync your fork.
+### 2) Make Your Game
+At this point you should have your own Fork on your PC, the correct LTS version of GameMaker installed and you can open up the project. From here you should figure out what kind of game you want to make, and then learn what section of the Loungeware neighborhood you're allowed to build in.
 
-*If you're not comfortable resolving merge conflicts yourself, skip this step.*
+See [[Microgame-Config|Microgame-Config]] to learn where and how to setup your game.
 
-# Submitting or updating your game
-See [[Submit-Your-Game|Submit-Your-Game]]
+See [[Testing-Your-Game|Testing-Your-Game]] to learn how to put Loungeware into dev mode so it runs your game immediately in test mode.
+
+See [[Good-Manners|Good-Manners]] to learn what kind of rules we have with our code and assets. This is a big project and as such we have to have a bit of organization
+
+See [[Submit-Your-Game|Submit-Your-Game]] to learn how to submit your game so we can all play it!
