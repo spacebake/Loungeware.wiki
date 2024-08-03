@@ -54,5 +54,4 @@ If you are trying to get a pixel-y look, you can draw to another surface and dra
 
 * If you need to give credit, you can do so in the credits field in the microgame config.
 
-
-Nothing lewd, offensive, or illegal is permitted.
+* Nothing lewd, offensive, or illegal is permitted.
