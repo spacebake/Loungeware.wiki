@@ -30,7 +30,7 @@ The LTS version of GameMaker is a completely separate install on your PC so you 
 Download it directly from Gamemaker here: [https://gamemaker.io/en/download/windows/lts/GameMaker.exe](https://gamemaker.io/en/download/windows/lts/GameMaker.exe)
 
 ### Advanced Use Only: 
-If you'd like to use [Stitch](https://github.com/bscotch/stitch) to manage your versions we created a bat file for you `stich_open_loungeware.bat` to open Loungeware in the correct LTS version. If you've never used Stitch before but would like to use it you can use the one-click installer `sitch_prepare_loungeware.bat` to install NodeJs via NVM and [Stitch](https://github.com/bscotch/stitch) all at once.
+If you'd like to use [Stitch](https://github.com/bscotch/stitch) to manage your versions we created a bat file for you `stich_open_loungeware.bat` to open Loungeware in the correct LTS version. If you've never used Stitch before but would like to use it you can use the one-click installer `sitch_prepare_loungeware.bat` to install NodeJs via NVM and [Stitch](https://github.com/bscotch/stitch) all at once. These bat files are in the root of the Loungeware Git repository.
 
 ## 4) Make Your Game
 At this point you should have your own Fork on your PC, the correct LTS version of GameMaker installed and you can open up the project. From here you should figure out what kind of game you want to make, and then learn what section of the Loungeware neighborhood you're allowed to build in.
