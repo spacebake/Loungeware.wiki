@@ -2,12 +2,12 @@
 
 If you've worked with GameMaker and used Github before then this is going to be familiar for you. If this is your first time do not worry! This guide is all that you need to get ready. If you get stuck at any point come see us on Discord! 
 
-## 0) Fork this repository
+## 1) Fork this repository
 Forking the project allows you to make changes to the project without advanced permissions on the official repository, just click FORK on the github website. 
 
 ![fork button](https://github.com/spacebake/Loungeware/assets/17294327/668107db-5713-45f1-8c70-246539709c2d)
 
-## 1) Clone your fork locally
+## 2) Clone your fork locally
 Once it's forked on github you can get the files onto your machine, and start working.
 
 * You can clone your fork from the command line
@@ -21,8 +21,10 @@ git clone https://github.com/your-name/Loungeware
 
 Remember if you need help with Git come ask us on Discord!
 
-### 2) Running the project  
-Loungeware has been around longer than you may realize! We want to make sure the game you write is around for years to come, in this effort we use the LTS ( Long Term Support ) version of GameMaker and you will too! The LTS version of GameMaker is a completely separate install on your PC so you can have your current version of GameMaker installed alongside at the same time. 
+### 3) Running the project  
+Loungeware has been around longer than you may realize! We want to make sure the game you make is around for years to come and as such we use the LTS ( Long Term Support ) version of GameMaker and you will too! 
+
+The LTS version of GameMaker is a completely separate install on your PC so you can have your current version of GameMaker installed alongside at the same time. 
 
 Download it directly from Gamemaker here: [https://gamemaker.io/en/download/windows/lts/GameMaker.exe](https://gamemaker.io/en/download/windows/lts/GameMaker.exe)
 
