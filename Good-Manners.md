@@ -21,6 +21,14 @@ You must use the macros provided in the `public_player_inputs` script in order t
 You get 4 directional keys (arrows/WASD) and A and B buttons (X and Z or K and L).
 This is to keep input uniform across all games.
 
+# Assets
+Only use assets that are either yours or you have permission to redistribute.
+Loungeware is open source which means we can't have assets in the project that are not allowed to be redistributed.
+You can use an asset that you didn't make in the following cases:
+* the asset is original (created by you), or has a CC0 license
+* you have explicit, written permission from the author
+* AI generated art or music is not allowed. All assets must be made by humans or animals. 
+
 # Audio
 You must use the functions in the `public_audio_functions` script to do audio-related things. This is to keep volume uniform across all games.
 
@@ -38,18 +46,13 @@ You currently cannot change the application surface size, it resizes to be as bi
 If you are trying to get a pixel-y look, you can draw to another surface and draw that surface stretched to the app surface.
 
 # Misc
-Please for the love of god if you don't know what Warioware is, look it up on YouTube or play Loungeware to get an idea of what a microgame should be like.
+* Please for the love of god if you don't know what WarioWare is, look it up on YouTube or play Loungeware to get an idea of what a microgame should be like.
 
-Aim for your game to be around 4-6 seconds.
+* Aim for your game to be around 4-6 seconds.
 
-Only use assets that are either yours or you have permission to redistribute.
-Loungeware is open source which means we can't have assets in the project that are not allowed to be redistributed.
-You can use an asset that you didn't make in the following cases:
-* the asset is original (created by you), or has a CC0 license
-* you have explicit, written permission from the author
+* Microgames should be straightforward enough that someone could figure out what to do within 1-2 tries. They should also be possible to beat every single time they are played.
 
-If you need to give credit, you can do so in the credits field in the microgame config.
+* If you need to give credit, you can do so in the credits field in the microgame config.
 
-Microgames should be straightforward enough that someone could figure out what to do within 1-2 tries. They should also be possible to beat every single time they are played.
 
 Nothing lewd, offensive, or illegal is permitted.
