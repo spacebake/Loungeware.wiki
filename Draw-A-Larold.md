@@ -1,7 +1,7 @@
 # Draw a shitty larold for Loungeware!
+Larolds are displayed randomly on the Loungeware pause-screen.
 ## Rules
 ![rules img](https://github.com/spacebake/Loungeware/assets/17294327/88e4aec9-7cad-4be1-b354-63cf43e3ce08) 
-
 
 ## Guide
 ![](https://github.com/spacebake/Loungeware/assets/17294327/df005e67-fe9e-492f-a8a5-f13a25cd5384)
