@@ -22,15 +22,11 @@ git clone https://github.com/your-name/Loungeware
 Remember if you need help with Git come ask us on Discord!
 
 ## 3) Running the project  
-Loungeware has been around longer than you may realize! We want to make sure the game you make is around for years to come and as such we use the LTS ( Long Term Support ) version of GameMaker.
+Loungeware has been around longer than you may realize! We want to make sure the game you make is around for years to come and as such we use the LTS ( Long Term Support ) version of GameMaker. This makes it easy for us to have everyone on the same version of GameMaker, which prevents newer versions breaking old games.
 
 The LTS version of GameMaker is a completely separate install on your PC so you can have your current version of GameMaker installed alongside at the same time. 
 
-### Suggested:
-Download it directly from Gamemaker here: [https://gamemaker.io/en/download/windows/lts/GameMaker.exe](https://gamemaker.io/en/download/windows/lts/GameMaker.exe)
-
-### Advanced Use Only: 
-If you'd like to use [Stitch](https://github.com/bscotch/stitch) to manage your versions we created a bat file for you `stich_open_loungeware.bat` to open Loungeware in the correct LTS version. If you've never used Stitch before but would like to use it you can use the one-click installer `sitch_prepare_loungeware.bat` to install NodeJs via NVM and [Stitch](https://github.com/bscotch/stitch) all at once. These bat files are in the root of the Loungeware Git repository.
+Download it directly from the GameMaker website here: [https://gamemaker.io/en/download/windows/lts/GameMaker.exe](https://gamemaker.io/en/download/windows/lts/GameMaker.exe)
 
 ## 4) Make Your Game
 At this point you should have your own Fork on your PC, the correct LTS version of GameMaker installed and you can open up the project. From here you should figure out what kind of game you want to make, and then learn what section of the Loungeware neighborhood you're allowed to build in.
