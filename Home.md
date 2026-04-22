@@ -26,7 +26,10 @@ Loungeware has been around longer than you may realize! We want to make sure the
 
 The LTS version of GameMaker is a completely separate install on your PC so you can have your current version of GameMaker installed alongside at the same time. 
 
-The version of LTS we use is ```--ide 2022.0.2.51 --runtime 2022.0.2.49```.
+The version of LTS we use is 
+```
+--ide 2022.0.2.51 --runtime 2022.0.2.49
+```
 if a newer version of LTS has become available, you may be able to update the project if you want. Ask on the Discord.
 
 Download it directly from the GameMaker website here: [https://gamemaker.io/en/download/windows/lts/GameMaker.exe](https://gamemaker.io/en/download/windows/lts/GameMaker.exe)
